@@ -1,8 +1,8 @@
 :root{color-scheme:dark light;--card:#0e0e10;--fg:#f4f1ea;--mut:rgba(244,241,234,.6);--ln:rgba(244,241,234,.08)}
 @media(prefers-color-scheme:light){:root{--card:#fff;--fg:#1c1a17;--mut:#6b6359;--ln:rgba(28,26,23,.1)}}
 *{box-sizing:border-box}
-html{background-color:#0a1020;background-image:radial-gradient(ellipse 90% 60% at 10% -10%,rgba(59,90,156,.42),transparent 65%),linear-gradient(#0a1020,#050506 70%);background-attachment:fixed}
-@media(prefers-color-scheme:light){html{background-color:#ebe7de;background-image:radial-gradient(ellipse 90% 60% at 10% -10%,rgba(90,120,176,.2),transparent 65%),linear-gradient(#ebe7de,#f6f2ea 70%)}}
+html{background-color:#0e1730;background-image:radial-gradient(ellipse 90% 60% at 10% -10%,rgba(59,90,156,.42),transparent 65%),linear-gradient(#0e1730,#050506 70%);background-attachment:fixed}
+@media(prefers-color-scheme:light){html{background-color:#e8e6df;background-image:radial-gradient(ellipse 90% 60% at 10% -10%,rgba(90,120,176,.2),transparent 65%),linear-gradient(#e8e6df,#f6f2ea 70%)}}
 body{margin:0;background:transparent;color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;min-height:100vh;overflow-x:hidden}
 main{max-width:44rem;margin:0 auto;padding:24px 20px 96px}
 nav{display:flex;gap:8px;margin:0 0 40px;flex-wrap:wrap}
