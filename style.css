@@ -1,9 +1,9 @@
 :root{color-scheme:dark light;--card:#0e0e10;--fg:#f4f1ea;--mut:rgba(244,241,234,.6);--ln:rgba(244,241,234,.08)}
 @media(prefers-color-scheme:light){:root{--card:#fff;--fg:#1c1a17;--mut:#6b6359;--ln:rgba(28,26,23,.1)}}
 *{box-sizing:border-box}
-html{background-color:#0b1020;background-image:radial-gradient(ellipse 80% 420px at 12% 420px,rgba(59,90,156,.45),rgba(59,90,156,0) 100%);background-repeat:no-repeat}
+html{background-color:#050608;background-image:radial-gradient(ellipse 80% 420px at 12% 420px,rgba(59,90,156,.45),rgba(59,90,156,0) 100%);background-repeat:no-repeat}
 @media(prefers-color-scheme:light){html{background-color:#ebe8e1;background-image:radial-gradient(ellipse 80% 420px at 12% 420px,rgba(90,120,176,.22),rgba(90,120,176,0) 100%)}}
-body{margin:0;background:transparent;color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;min-height:100vh;overflow-x:hidden}
+body{margin:0;background:linear-gradient(#050608 0,rgba(12,20,40,.9) 14%,rgba(11,16,32,.9) 55%,#050608 95%);color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;min-height:100vh;overflow-x:hidden}
 main{max-width:44rem;margin:0 auto;padding:24px 20px 96px}
 nav{display:flex;gap:8px;margin:0 0 40px;flex-wrap:wrap}
 nav a{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:999px;background:var(--ln);color:var(--fg);font-size:13px;font-weight:600;text-decoration:none;transition:transform .12s}
@@ -25,3 +25,5 @@ td,th{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px sol
 @media(min-width:800px){main{padding:56px 32px 128px}body{font-size:18px;line-height:1.6}h1{font-size:56px;line-height:60px}.lead{font-size:22px;line-height:32px;padding:28px 32px}h2{font-size:22px;line-height:28px;margin-top:48px}table{font-size:16px;line-height:22px}nav{margin-bottom:56px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 td:first-child{font-weight:600}
+
+@media(prefers-color-scheme:light){body{background:transparent}}
